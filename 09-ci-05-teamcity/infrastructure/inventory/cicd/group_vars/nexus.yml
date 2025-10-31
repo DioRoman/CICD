@@ -1,0 +1,8 @@
+---
+nexus_version: "3.82.0-08"
+nexus_install_dir: /opt/nexus
+nexus_data_dir: /opt/sonatype-work
+nexus_user: ubuntu
+nexus_group: nexus
+nexus_service_name: nexus
+nexus_port: 8081
